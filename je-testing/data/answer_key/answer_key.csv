@@ -1,0 +1,49 @@
+anomaly_no,je_id,anomaly_type,what_was_planted,tests_expected_to_catch
+1,100450,just_under_limit,"$9,975 vs $10,000 limit, paid straight from cash","T03,T02"
+2,100656,vague_description,Description 'misc',T12
+3,100879,outlier_amount,~10x normal monthly utility bill (extra zero); was approved,T13
+4,100924,weekend_posting,Manual entry posted and keyed on a Sunday,T01
+5,101050,duplicate,Duplicate of TechServe IT invoice #TEC-29025 (altered ref),T10
+6,101083,duplicate,Duplicate of QuickFix Maintenance invoice #QUI-44053 (exact copy),T10
+7,101129,self_approved,Assistant controller approved own entry,T06
+8,101230,fabricated_amount,"Treasury analyst wires to 'advisory services' (8xxx/9xxx amounts, outside role)","T14,T04"
+9,101321,extract_missing_entry,Entire entry missing from extract (je_id gap; TB won't tie),T00
+10,101322,unapproved_over_limit,"$14,620 by AP clerk (limit $10,000), no approver",T06
+11,101510,round_amount,Large round-dollar accrual with thin support,T02
+12,101722,duplicate,Duplicate of Delta Travel invoice #DEL-68656 (exact copy),T10
+13,101848,outside_role,AP clerk issues a customer credit (could hide stolen customer payments),T04
+14,101942,fictitious_vendor,Fake vendor billed via manual entry; vendor not in AP history,none on list (vendor master analysis)
+15,102166,vague_description,Blank description,T12
+16,102273,fabricated_amount,"Treasury analyst wires to 'advisory services' (8xxx/9xxx amounts, outside role)","T14,T04"
+17,102387,round_amount,"Round $40,000 'estimated' accrual to misc expense","T02,T12,T13"
+18,102565,period_end_manual,Quarter-end credit to COGS boosts gross margin,"T07,T11,T13"
+19,102599,terminated_user,Posted 19 days after termination,T05
+20,102629,holiday_posting,"Controller books manual revenue on July 4th, no approver","T01,T11"
+21,102797,backdated,Keyed July 15 into May (45 days late); defers rent expense,"T08,T11"
+22,102848,outlier_amount,~10x normal office supplies order,T13
+23,102919,outside_role,AR clerk posts to salaries expense,T04
+24,103153,fabricated_amount,"Treasury analyst wires to 'advisory services' (8xxx/9xxx amounts, outside role)","T14,T04"
+25,103214,fictitious_vendor,Fake vendor billed via manual entry; vendor not in AP history,none on list (vendor master analysis)
+26,103252,terminated_user,Posted two months after termination,T05
+27,103332,just_under_limit,"$49,850 vs $50,000 limit","T03,T13"
+28,103417,odd_hours,Human user posting at 2:47 AM,T09
+29,103462,extract_dropped_line,Sales tax line missing from extract -> entry out of balance,T00
+30,103577,unusual_pairing,Manual Dr Cash / Cr Revenue (revenue normally flows through AR),T11
+31,103655,round_amount,"Round $120,000 cash moved into suspense","T02,T11,T13"
+32,103760,unapproved_over_limit,"$38,775 by FA accountant (limit $25,000), no approver; FA role has no cash access","T06,T04"
+33,103844,outside_role,IT administrator (no posting rights) posts a cash disbursement,T04
+34,103938,vague_description,'adj' moving receivables into suspense at quarter end,"T12,T07,T11"
+35,104074,unusual_pairing,Dr Retained Earnings / Cr Expense: hides current expense in equity,T11
+36,104175,just_under_limit,"$9,948.12 vs $10,000 limit",T03
+37,104285,fictitious_vendor,Fake vendor billed via manual entry; vendor not in AP history,none on list (vendor master analysis)
+38,104440,self_approved,GL accountant approved own entry at month end,"T06,T07"
+39,104507,split_entry,"One $19,550 invoice split into two entries minutes apart to stay under $10,000","T03,T10"
+40,104508,split_entry,"One $19,550 invoice split into two entries minutes apart to stay under $10,000","T03,T10"
+41,104624,odd_hours,3:21 AM 'wire fee' ~20x normal bank fees,"T09,T13"
+42,104747,unusual_pairing,Dr Equipment / Cr Repairs: expenses turned into assets,T11
+43,104843,holiday_posting,Cash out on Thanksgiving Day,T01
+44,105346,period_end_manual,Manual service revenue Dec 30,"T07,T11"
+45,105363,period_end_manual,"Large manual revenue on last day of year, bypasses billing system","T07,T11,T13"
+46,105364,self_approved,Controller self-approves $210k accrual release on Dec 31 (cookie-jar reserve),"T06,T07,T02,T11,T13"
+47,105389,backdated,"Keyed Jan 27, 2026 into FY2025 (27 days after year end)","T08,T07,T11"
+48,105390,backdated,"CFO keys expense reduction into FY2025 on Feb 4, 2026","T08,T07"

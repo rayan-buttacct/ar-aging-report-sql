@@ -1,0 +1,211 @@
+role,account_id
+System,1000
+System,1010
+System,1100
+System,1150
+System,1200
+System,1300
+System,1500
+System,1510
+System,1900
+System,2000
+System,2100
+System,2110
+System,2200
+System,2300
+System,2500
+System,3000
+System,3100
+System,4000
+System,4100
+System,4900
+System,5000
+System,6000
+System,6010
+System,6100
+System,6200
+System,6300
+System,6400
+System,6500
+System,6600
+System,6700
+System,6800
+System,6900
+System,6950
+System,6990
+System,7000
+CFO,1000
+CFO,1010
+CFO,1100
+CFO,1150
+CFO,1200
+CFO,1300
+CFO,1500
+CFO,1510
+CFO,1900
+CFO,2000
+CFO,2100
+CFO,2110
+CFO,2200
+CFO,2300
+CFO,2500
+CFO,3000
+CFO,3100
+CFO,4000
+CFO,4100
+CFO,4900
+CFO,5000
+CFO,6000
+CFO,6010
+CFO,6100
+CFO,6200
+CFO,6300
+CFO,6400
+CFO,6500
+CFO,6600
+CFO,6700
+CFO,6800
+CFO,6900
+CFO,6950
+CFO,6990
+CFO,7000
+Controller,1000
+Controller,1010
+Controller,1100
+Controller,1150
+Controller,1200
+Controller,1300
+Controller,1500
+Controller,1510
+Controller,1900
+Controller,2000
+Controller,2100
+Controller,2110
+Controller,2200
+Controller,2300
+Controller,2500
+Controller,3000
+Controller,3100
+Controller,4000
+Controller,4100
+Controller,4900
+Controller,5000
+Controller,6000
+Controller,6010
+Controller,6100
+Controller,6200
+Controller,6300
+Controller,6400
+Controller,6500
+Controller,6600
+Controller,6700
+Controller,6800
+Controller,6900
+Controller,6950
+Controller,6990
+Controller,7000
+Assistant Controller,1000
+Assistant Controller,1010
+Assistant Controller,1100
+Assistant Controller,1150
+Assistant Controller,1200
+Assistant Controller,1300
+Assistant Controller,1500
+Assistant Controller,1510
+Assistant Controller,1900
+Assistant Controller,2000
+Assistant Controller,2100
+Assistant Controller,2110
+Assistant Controller,2200
+Assistant Controller,2300
+Assistant Controller,2500
+Assistant Controller,3000
+Assistant Controller,3100
+Assistant Controller,4000
+Assistant Controller,4100
+Assistant Controller,4900
+Assistant Controller,5000
+Assistant Controller,6000
+Assistant Controller,6010
+Assistant Controller,6100
+Assistant Controller,6200
+Assistant Controller,6300
+Assistant Controller,6400
+Assistant Controller,6500
+Assistant Controller,6600
+Assistant Controller,6700
+Assistant Controller,6800
+Assistant Controller,6900
+Assistant Controller,6950
+Assistant Controller,6990
+Assistant Controller,7000
+GL Accountant,1000
+GL Accountant,1010
+GL Accountant,1100
+GL Accountant,1150
+GL Accountant,1200
+GL Accountant,1300
+GL Accountant,1500
+GL Accountant,1510
+GL Accountant,1900
+GL Accountant,2000
+GL Accountant,2100
+GL Accountant,2110
+GL Accountant,2200
+GL Accountant,2300
+GL Accountant,2500
+GL Accountant,3000
+GL Accountant,3100
+GL Accountant,4000
+GL Accountant,4100
+GL Accountant,4900
+GL Accountant,5000
+GL Accountant,6000
+GL Accountant,6010
+GL Accountant,6100
+GL Accountant,6200
+GL Accountant,6300
+GL Accountant,6400
+GL Accountant,6500
+GL Accountant,6600
+GL Accountant,6700
+GL Accountant,6800
+GL Accountant,6900
+GL Accountant,6950
+GL Accountant,6990
+GL Accountant,7000
+AP Clerk,1000
+AP Clerk,1200
+AP Clerk,1300
+AP Clerk,2000
+AP Clerk,2100
+AP Clerk,6200
+AP Clerk,6400
+AP Clerk,6500
+AP Clerk,6600
+AP Clerk,6700
+AR Clerk,1000
+AR Clerk,1100
+AR Clerk,1150
+AR Clerk,2300
+AR Clerk,4000
+AR Clerk,4100
+AR Clerk,4900
+Payroll Specialist,1010
+Payroll Specialist,2110
+Payroll Specialist,2200
+Payroll Specialist,6000
+Payroll Specialist,6010
+Fixed Asset Accountant,1500
+Fixed Asset Accountant,1510
+Fixed Asset Accountant,2000
+Fixed Asset Accountant,2100
+Fixed Asset Accountant,6400
+Fixed Asset Accountant,6800
+Treasury Analyst,1000
+Treasury Analyst,1010
+Treasury Analyst,2200
+Treasury Analyst,2300
+Treasury Analyst,2500
+Treasury Analyst,6950
+Treasury Analyst,7000

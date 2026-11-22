@@ -1,0 +1,15 @@
+user_id,full_name,department,role,approval_limit,hire_date,termination_date
+SYS_BATCH,System Batch Process,IT,System,,2018-01-01,
+dwhitfield,Dana Whitfield,Finance,CFO,1000000,2016-04-11,
+mlee,Marcus Lee,Accounting,Controller,250000,2019-02-04,
+pshah,Priya Shah,Accounting,Assistant Controller,100000,2020-08-17,
+tbecker,Tom Becker,Accounting,GL Accountant,50000,2021-06-01,
+agomez,Alicia Gomez,Accounting,GL Accountant,50000,2022-01-10,
+koneil,Kevin O'Neil,Accounts Payable,AP Clerk,10000,2021-03-15,
+skim,Sara Kim,Accounts Payable,AP Clerk,10000,2023-05-22,
+jporter,James Porter,Accounts Payable,AP Clerk,10000,2019-09-09,2025-06-13
+lchu,Linda Chu,Accounts Receivable,AR Clerk,10000,2020-11-02,
+rdouglas,Ray Douglas,Payroll,Payroll Specialist,25000,2018-07-23,
+npatel,Nina Patel,Accounting,Fixed Asset Accountant,25000,2022-09-12,
+ohaddad,Omar Haddad,Treasury,Treasury Analyst,50000,2021-10-04,
+bcarter,Ben Carter,IT,IT Administrator,0,2020-03-02,

@@ -1,0 +1,36 @@
+account_id,account_name,account_type,normal_balance
+1000,Cash - Operating,Asset,Debit
+1010,Cash - Payroll,Asset,Debit
+1100,Accounts Receivable,Asset,Debit
+1150,Allowance for Doubtful Accounts,Asset,Credit
+1200,Inventory,Asset,Debit
+1300,Prepaid Insurance,Asset,Debit
+1500,Equipment,Asset,Debit
+1510,Accumulated Depreciation - Equipment,Asset,Credit
+1900,Suspense,Asset,Debit
+2000,Accounts Payable,Liability,Credit
+2100,Accrued Liabilities,Liability,Credit
+2110,Accrued Payroll,Liability,Credit
+2200,Payroll Taxes Payable,Liability,Credit
+2300,Sales Tax Payable,Liability,Credit
+2500,Notes Payable,Liability,Credit
+3000,Common Stock,Equity,Credit
+3100,Retained Earnings,Equity,Credit
+4000,Sales Revenue,Revenue,Credit
+4100,Service Revenue,Revenue,Credit
+4900,Sales Returns and Allowances,Revenue,Debit
+5000,Cost of Goods Sold,Expense,Debit
+6000,Salaries Expense,Expense,Debit
+6010,Payroll Tax Expense,Expense,Debit
+6100,Rent Expense,Expense,Debit
+6200,Utilities Expense,Expense,Debit
+6300,Insurance Expense,Expense,Debit
+6400,Repairs and Maintenance,Expense,Debit
+6500,Office Supplies,Expense,Debit
+6600,Consulting Fees,Expense,Debit
+6700,Travel and Entertainment,Expense,Debit
+6800,Depreciation Expense,Expense,Debit
+6900,Bad Debt Expense,Expense,Debit
+6950,Bank Fees,Expense,Debit
+6990,Miscellaneous Expense,Expense,Debit
+7000,Interest Expense,Expense,Debit
